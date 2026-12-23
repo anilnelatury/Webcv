@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anil Kumar Nelatury · Operations Excellence</title>
+  <style>
+    :root {
+      --bg: #090a0f;
+      --surface: #12141c;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.15);
+      --border: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    .wrapper { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+    
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 60px; }
+    .logo { font-weight: 700; font-size: 1.2rem; color: var(--accent); letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; color: var(--text-muted); }
+    .nav-links a { color: inherit; text-decoration: none; }
+
+    .hero { margin-bottom: 60px; }
+    .eyebrow { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 12px; }
+    h1 { font-size: 3rem; font-weight: 800; line-height: 1.1; margin-bottom: 16px; }
+    .bio { font-size: 1.1rem; color: var(--text-muted); max-width: 650px; margin-bottom: 24px; }
+    .contact-bar { display: flex; gap: 16px; align-items: center; }
+    .btn { background: var(--surface); color: var(--text-main); padding: 10px 20px; border-radius: 8px; font-size: 0.9rem; border: 1px solid var(--border); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), #7dd3fc); color: #000; font-weight: 600; border: none; }
+
+    .section-title { font-size: 1.5rem; margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+    .section-title::before { content: ''; display: block; width: 6px; height: 24px; background: var(--accent); border-radius: 2px; }
+
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 60px; }
+    .stat-card { background: var(--surface); padding: 24px; border-radius: 12px; border: 1px solid var(--border); }
+    .stat-card .val { font-size: 2rem; font-weight: 700; color: var(--accent); }
+    .stat-card .lbl { font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; margin-top: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 60px; }
+    .card { background: var(--surface); padding: 28px; border-radius: 12px; border: 1px solid var(--border); }
+    .card h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    .timeline { border-left: 1px solid var(--border); padding-left: 24px; margin-left: 10px; display: flex; flex-direction: column; gap: 40px; margin-bottom: 60px; }
+    .t-item { position: relative; }
+    .t-item::before { content: ''; position: absolute; left: -29px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent-glow); }
+    .t-date { font-size: 0.8rem; color: var(--accent); margin-bottom: 4px; font-weight: 600; }
+    .t-role { font-size: 1.2rem; font-weight: 700; margin-bottom: 4px; }
+    .t-co { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 12px; }
+    .t-desc { color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; }
+
+    footer { border-top: 1px solid var(--border); padding-top: 32px; display: flex; justify-content: space-between; color: var(--text-muted); font-size: 0.9rem; }
+
+    @media (max-width: 768px) {
+      .stats-grid, .grid-2 { grid-template-columns: 1fr; }
+      h1 { font-size: 2.2rem; }
+      header { margin-bottom: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="logo">AKN.</div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
+
+    <main id="about">
+      <section class="hero">
+        <div class="eyebrow">// OPERATIONS EXCELLENCE LEADER</div>
+        <h1>Anil Kumar Nelatury</h1>
+        <p class="bio">
+          Deputy Manager driving operational excellence, SLA governance, and cloud service delivery. 
+          Proven track record leading global teams, optimizing cross-functional workflows, and utilizing data analytics to ensure zero-defect operations.
+        </p>
+        <div class="contact-bar">
+          <a href="mailto:Anilnelatury@gmail.com" class="btn btn-primary">Get in Touch</a>
+          <a href="https://linkedin.com/in/anil-n-69152813" class="btn" target="_blank">LinkedIn Profile</a>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card"><div class="val">15+</div><div class="lbl">Years Experience</div></div>
+        <div class="stat-card"><div class="val">100%</div><div class="lbl">SLA Compliance</div></div>
+        <div class="stat-card"><div class="val">Zero</div><div class="lbl">Defect Support</div></div>
+        <div class="stat-card"><div class="val">AI/ML</div><div class="lbl">Data Stack</div></div>
+      </section>
+
+      <section id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-date">DEC 2021 — PRESENT</div>
+            <div class="t-role">Deputy Manager</div>
+            <div class="t-co">Wipro Limited</div>
+            <div class="t-desc">
+              Driving operational excellence across Azure Release Operations. Managing cross-functional teams supporting Google Accessibility and Google Shopping workstreams, achieving 100% SLA compliance through predictive analytics and fast-track training.
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">APR 2017 — SEP 2021</div>
+            <div class="t-role">Team Leader</div>
+            <div class="t-co">Tech Mahindra</div>
+            <div class="t-desc">
+              Mentored operations teams supporting Telstra and AT&T. Implemented workflow innovations that reduced handle time, resolved complex network disruptions, and leveraged NPS metrics to drive service enhancements.
+            </div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">JUL 2014 — MAR 2017</div>
+            <div class="t-role">Senior Customer Service Executive</div>
+            <div class="t-co">Dell International</div>
+            <div class="t-desc">
+              Established service benchmarks, resolved technical inquiries across multi-system environments, and significantly decreased escalation rates while maintaining strict audit readiness.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="grid-2">
+        <div class="card">
+          <h3>Core Competencies</h3>
+          <p>Operational Excellence, SLA Governance, Cloud Operations (Azure, AWS), IT Service Desk Management, Stakeholder Management, Business Continuity, and Process Optimization.</p>
+        </div>
+        <div class="card">
+          <h3>Technical &amp; Data Stack</h3>
+          <p>Python, SQL Server, KQL, Power BI, Tableau, Generative AI &amp; RAG concepts, LangChain, MS Office Suite, and Power Automate.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Key Initiatives</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Project Sunrise (Telstra Australia)</h3>
+            <p>Led end-to-end project management in Brisbane, coordinating across engineering and service delivery units to maintain strict milestones and risk registers.</p>
+          </div>
+          <div class="card">
+            <h3>Data Science KPI Analytics</h3>
+            <p>Architected a predictive analytics framework using Python and Power BI to forecast queue volumes and SLA risks, eliminating manual reporting overhead.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2026 Anil Kumar Nelatury. All rights reserved.</div>
+      <div>Hyderabad, India</div>
+    </footer>
+  </div>
+</body>
+</html>
